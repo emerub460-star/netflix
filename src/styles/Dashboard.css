@@ -1,0 +1,55 @@
+.app {
+  display: flex;
+  width: 100vw;
+  height: 100vh;
+  background-color: #0f0f0f;
+  color: white;
+  font-family: Arial;
+}
+
+.sidebar {
+  width: 220px;
+  background-color: #141414;
+  padding: 20px;
+}
+
+.logo {
+  color: #e50914;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.menu {
+  margin-top: 20px;
+  color: #aaa;
+}
+
+.main {
+  flex: 1;
+  padding: 20px;
+}
+
+.kpiContainer {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.kpiCard {
+  flex: 1;
+  background-color: #1a1a1a;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.card {
+  background-color: #1a1a1a;
+  padding: 15px;
+  border-radius: 10px;
+}
